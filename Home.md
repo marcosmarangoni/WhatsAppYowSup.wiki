@@ -7,12 +7,12 @@ Quando vamos de cima para baixo estamos enviando uma mensagem.
 ## **YowLayer:**
     Essa é a camada base de todas as classes. Nela é implementada a base de envio e recepção. Dados vindo de cima são dados que serão enviados, e dados que vem de baixo são dados que serão recebidos.
 
-`class PassthroughLayer(YowLayer):`
-    `def send(self, data):`
-        `self.toLower(data)`
+`class PassthroughLayer(YowLayer):
+    def send(self, data):
+        self.toLower(data)
 
-    `def receive(self, data):`
-        `self.toUpper(data)`
+    def receive(self, data):
+        self.toUpper(data)`
 
 
 All credits to:
