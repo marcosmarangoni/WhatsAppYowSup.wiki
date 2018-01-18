@@ -20,6 +20,8 @@ class PassthroughLayer(YowLayer):
         self.toUpper(data) #enviar para camadas acima (recebendo)
 ```
 
+YowLayer está no arquivo __init__ na pasta ./yowsup/layers
+
 ###### YowLayerEvent
 
 YowLayers also are able to send and receive events to and from other layers.
