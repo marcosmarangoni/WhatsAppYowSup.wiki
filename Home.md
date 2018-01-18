@@ -13,9 +13,14 @@ Here is an example pass-through layer that you can place anywhere in the stack a
 
 All credits to:
 [tgalal](https://github.com/tgalal)
+
 [CODeRUS](https://github.com/CODeRUS)
+
 [mgp25](https://github.com/mgp25)
+
 [https://github.com/SikiFn](SikiFn)
+
 [0xTryCatch](https://github.com/0xTryCatch)
+
 [shirioko](https://github.com/shirioko)
 
