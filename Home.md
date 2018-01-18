@@ -4,12 +4,16 @@ Yowsup funciona por meio de camadas, cada uma tendo uma função. Elas são arma
 Quando vamos de baixo para cima estamos recebendo uma mensagem.
 Quando vamos de cima para baixo estamos enviando uma mensagem.
 
-YowLayer
-This is the base class for all Yowsup layers. A layer should implement at least a send method and a receive method. The receive method is called for data coming from the layer below, and the send method is called for data coming from the layer above.
+## **YowLayer:**
+    Essa é a camada base de todas as classes. Nela é implementada a base de envio e recepção. Dados vindo de cima são dados que serão enviados, e dados que vem de baixo são dados que serão recebidos.
 
-YowLayer
+`class PassthroughLayer(YowLayer):`
+    `def send(self, data):`
+        `self.toLower(data)`
 
-Here is an example pass-through layer that you can place anywhere in the stack and it just passes through the data it gets from above and below:
+    `def receive(self, data):`
+        `self.toUpper(data)`
+
 
 All credits to:
 
