@@ -12,6 +12,7 @@ YowLayer
 Here is an example pass-through layer that you can place anywhere in the stack and it just passes through the data it gets from above and below:
 
 All credits to:
+
 [tgalal](https://github.com/tgalal)
 
 [CODeRUS](https://github.com/CODeRUS)
